@@ -1,0 +1,73 @@
+@import './base.css';
+
+:root {
+  color-scheme: dark;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  background: #0a0b0d;
+  color: #e2e8f0;
+}
+
+a,
+button {
+  font: inherit;
+}
+
+.heading-mono,
+.tag-mono {
+  font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
+  letter-spacing: 0.12em;
+}
+
+.site-shell {
+  min-height: 100vh;
+}
+
+.placeholder-section {
+  min-height: 100vh;
+  padding: 10rem 1.25rem 4rem;
+  display: grid;
+  align-content: center;
+  background:
+    linear-gradient(rgb(255 95 31 / 4%) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(255 95 31 / 4%) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.placeholder-section > * {
+  width: min(100%, 1500px);
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.placeholder-section .tag-mono {
+  color: #ff5f1f;
+  font-size: 0.7rem;
+}
+
+.placeholder-section h1 {
+  margin-top: 1rem;
+  color: #e2e8f0;
+  font-size: clamp(2.25rem, 8vw, 6rem);
+  line-height: 0.95;
+}
+
+.placeholder-section p:last-child {
+  margin-top: 1.5rem;
+  color: rgb(226 232 240 / 60%);
+}
+
+.anchor-section {
+  min-height: 1px;
+  scroll-margin-top: 5rem;
+}
+
+@media (min-width: 768px) {
+  .placeholder-section {
+    padding-right: 2.5rem;
+    padding-left: 2.5rem;
+  }
+}
